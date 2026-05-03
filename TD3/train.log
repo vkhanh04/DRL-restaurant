@@ -1,0 +1,94 @@
+nohup: ignoring input
+[33m[WARN] [1777642546.808901593]: Shutdown request received.[0m
+[33m[WARN] [1777642546.815108645]: Reason given for shutdown: [[/robot_state_publisher] Reason: new node registered with same name][0m
+shutdown request: [/moving_humans] Reason: new node registered with same name
+[INFO] [1777642549.318870, 0.189000]: [moving_humans] Node started — 3 actors active.
+[ERROR] [1777642551.785269, 0.189000]: Spawn service failed. Exiting.
+[INFO] [1777642538.710418, 0.000000]: Loading model XML from ros parameter robot_description
+[INFO] [1777642538.716915, 0.000000]: Waiting for service /gazebo/spawn_urdf_model
+[INFO] [1777642547.159874, 0.035000]: Calling service /gazebo/spawn_urdf_model
+shutdown request: [/urdf_spawner] Reason: new node registered with same name
+Service call failed: service [/gazebo/spawn_urdf_model] returned no response
+[31m[ERROR] [1777642551.787692235, 0.189000000]: SpawnModel: Failure - model name r1 already exist.[0m
+[33m[WARN] [1777642551.905632796, 0.189000000]: DiffDrive(ns = r1/): missing <publishOdomTF> default is true[0m
+[33m[WARN] [1777642551.906458610, 0.189000000]: GazeboRosDiffDrive Plugin (ns = ) missing <publishTf>, defaults to 1[0m
+[0m[INFO] [1777642542.812803126]: Finished loading Gazebo ROS API Plugin.[0m
+[0m[INFO] [1777642542.814306034]: waitForService: Service [/gazebo/set_physics_properties] has not been advertised, waiting...[0m
+[0m[INFO] [1777642547.121864863, 0.001000000]: waitForService: Service [Exception ignored in: <_io.TextIOWrapper name='<stdout>' mode='w' encoding='utf-8'>
+BrokenPipeError: [Errno 32] Broken pipe
+igure ready.[0m
+[0m[INFO] [1777642548.765400901, 0.189000000]: Camera Plugin: Using the 'robotNamespace' param: '/'[0m
+[0m[INFO] [1777642548.771109566, 0.189000000]: Camera Plugin (ns = /)  <tf_prefix_>, set to ""[0m
+[0m[INFO] [1777642549.038811027, 0.189000000]: Camera Plugin: The 'robotNamespace' param was empty[0m
+[0m[INFO] [1777642549.041848982, 0.189000000]: Camera Plugin (ns = r1)  <tf_prefix_>, set to ""[0m
+[0m[INFO] [1777642549.732235058, 0.189000000]: Laser Plugin: The 'robotNamespace' param was empty[0m
+[0m[INFO] [1777642549.732408365, 0.189000000]: Starting Laser Plugin (ns = r1)[0m
+[0m[INFO] [1777642549.734208156, 0.189000000]: Laser Plugin (ns = r1)  <tf_prefix_>, set to ""[0m
+[0m[INFO] [1777642551.805525972, 0.189000000]: Velodyne laser plugin missing <min_intensity>, defaults to no clipping[0m
+[0m[INFO] [1777642551.808488467, 0.189000000]: Velodyne laser plugin ready, 16 lasers[0m
+[0m[INFO] [1777642551.904607213, 0.189000000]: Starting plugin DiffDrive(ns = r1/)[0m
+[0m[INFO] [1777642551.904774888, 0.189000000]: DiffDrive(ns = r1/): <rosDebugLevel> = Debug[0m
+[0m[INFO] [1777642551.905458193, 0.189000000]: DiffDrive(ns = r1/): <tf_prefix> = [0m
+[32m[DEBUG] [1777642551.905534254, 0.189000000]: DiffDrive(ns = r1/): <commandTopic> = cmd_vel[0m
+[32m[DEBUG] [1777642551.905549422, 0.189000000]: DiffDrive(ns = r1/): <odometryTopic> = odom[0m
+[32m[DEBUG] [1777642551.905557110, 0.189000000]: DiffDrive(ns = r1/): <odometryFrame> = odom[0m
+[32m[DEBUG] [1777642551.905566022, 0.189000000]: DiffDrive(ns = r1/): <robotBaseFrame> = base_link[0m
+[32m[DEBUG] [1777642551.905606160, 0.189000000]: DiffDrive(ns = r1/): <publishWheelTF> = false[0m
+[32m[DEBUG] [1777642551.905908212, 0.189000000]: DiffDrive(ns = r1/): <publishWheelJointState> = true[0m
+[32m[DEBUG] [1777642551.905985052, 0.189000000]: DiffDrive(ns = r1/): <wheelSeparation> = 0.29999999999999999[0m
+[32m[DEBUG] [1777642551.906029058, 0.189000000]: DiffDrive(ns = r1/): <wheelDiameter> = 0.17999999999999999[0m
+[32m[DEBUG] [1777642551.906070183, 0.189000000]: DiffDrive(ns = r1/): <wheelAcceleration> = 1.8[0m
+[32m[DEBUG] [1777642551.906099958, 0.189000000]: DiffDrive(ns = r1/): <wheelTorque> = 20[0m
+[32m[DEBUG] [1777642551.906207462, 0.189000000]: DiffDrive(ns = r1/): <updateRate> = 50[0m
+[32m[DEBUG] [1777642551.906294892, 0.189000000]: DiffDrive(ns = r1/): <odometrySource> = world := 1[0m
+[32m[DEBUG] [1777642551.906356840, 0.189000000]: DiffDrive(ns = r1/): <leftJoint> = left_hub_joint[0m
+[32m[DEBUG] [1777642551.906404971, 0.189000000]: DiffDrive(ns = r1/): <rightJoint> = right_hub_joint[0m
+[0m[INFO] [1777642551.907721336, 0.189000000]: DiffDrive(ns = r1/): Advertise joint_states[0m
+[0m[INFO] [1777642551.908534324, 0.189000000]: DiffDrive(ns = r1/): Try to subscribe to cmd_vel[0m
+[0m[INFO] [1777642551.911327629, 0.189000000]: DiffDrive(ns = r1/): Subscribe to cmd_vel[0m
+[0m[INFO] [1777642551.911901026, 0.189000000]: DiffDrive(ns = r1/): Advertise odom on odom [0m
+[0m[INFO] [1777642551.920398406, 0.189000000]: GazeboRosJointStatePublisher is going to publish joint: chassis_swivel_joint[0m
+[0m[INFO] [1777642551.920492665, 0.189000000]: GazeboRosJointStatePublisher is going to publish joint: swivel_wheel_joint[0m
+[0m[INFO] [1777642551.920504784, 0.189000000]: GazeboRosJointStatePublisher is going to publish joint: left_hub_joint[0m
+[0m[INFO] [1777642551.920511851, 0.189000000]: GazeboRosJointStatePublisher is going to publish joint: right_hub_joint[0m
+[0m[INFO] [1777642551.920523634, 0.189000000]: Starting GazeboRosJointStatePublisher Plugin (ns = r1/)!, parent name: r1[0m
+[32m[DEBUG] [1777642552.0827260[31m[ERROR] [1777642602.308472063]: [registerService] Failed to contact master at [localhost:11311].  Retrying...[0m
+[31m[rosout-1] process has died [pid 11528, exit code -9, cmd /opt/ros/noetic/lib/rosout/rosout __name:=rosout __log:=/home/ledvi/.ros/log/a1790f86-4562-11f1-8538-ff4aab407489/rosout-1.log].
+log file: /home/ledvi/.ros/log/a1790f86-4562-11f1-8538-ff4aab407489/rosout-1*.log[0m
+[31m================================================================================REQUIRED process [master] has died!
+process has died [pid 11503, exit code -9, cmd rosmaster --core -p 11311 -w 3 __log:=/home/ledvi/.ros/log/a1790f86-4562-11f1-8538-ff4aab407489/master.log].
+log file: /home/ledvi/.ros/log/a1790f86-4562-11f1-8538-ff4aab407489/master*.log
+Initiating shutdown!
+================================================================================[0m
+... logging to /home/ledvi/.ros/log/a1790f86-4562-11f1-8538-ff4aab407489/roslaunch-VKHANH-11482.log
+Checking log directory for disk usage. This may take a while.
+Press Ctrl-C to interrupt
+Done checking log file disk usage. Usage is <1GB.
+]2;roscore
+[1mstarted roslaunch server http://localhost:41055/[0m
+ros_comm version 1.17.4
+
+
+SUMMARY
+========
+
+PARAMETERS
+ * /rosdistro: noetic
+ * /rosversion: 1.17.4
+
+NODES
+
+auto-starting new master
+[1mprocess[master]: started with pid [11503][0m
+[1mROS_MASTER_URI=http://localhost:11311/[0m
+]2;roscore http://localhost:11311/
+[1msetting /run_id to a1790f86-4562-11f1-8538-ff4aab407489[0m
+[1mprocess[rosout-1]: started with pid [11528][0m
+started core service [/rosout]
+[rosout-1] restarting process
+[1mprocess[rosout-1]: started with pid [16085][0m
+[rosout-1] killing on exit
+[master] killing on exit
+shutting down processing monitor...
+... shutting down processing monitor complete
+[1mdone[0m
