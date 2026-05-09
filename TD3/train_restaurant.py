@@ -278,6 +278,34 @@ torch.manual_seed(seed)
 np.random.seed(seed)
 
 network       = TD3(state_dim, action_dim, max_action)
+
+PRETRAINED_ACTOR_PATH = "./pytorch_models/TD3_velodyne_actor.pth"
+
+if os.path.exists(PRETRAINED_ACTOR_PATH):
+    try:
+        pretrained_weights = torch.load(PRETRAINED_ACTOR_PATH, map_location=device)
+
+        # state_dim có thể khác (velodyne=40, restaurant=40) — load strict=False để bỏ qua
+        missing, unexpected = network.actor.load_state_dict(
+            pretrained_weights, strict=False
+        )
+        network.actor_target.load_state_dict(
+            pretrained_weights, strict=False
+        )
+ 
+        print(f"[Transfer] Actor loaded từ {PRETRAINED_ACTOR_PATH}")
+        if missing:
+            print(f"[Transfer] Layers không load được (bỏ qua): {missing}")
+ 
+        expl_noise = 0.5
+        print(f"[Transfer] expl_noise giảm xuống {expl_noise} (đã có pretrained)")
+ 
+    except Exception as e:
+        print(f"[Transfer] Không load được pretrained: {e}")
+        print("[Transfer] Train từ đầu với random weights.")
+else:
+    print(f"[Transfer] Không tìm thấy {PRETRAINED_ACTOR_PATH} — train từ đầu.")
+ 
 replay_buffer = ReplayBuffer(buffer_size, seed)
 
 if load_model:
